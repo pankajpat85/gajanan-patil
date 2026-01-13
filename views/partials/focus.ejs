@@ -1,0 +1,13 @@
+<section id="focus" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal"><%= t.focus.title %></h2>
+        <div class="grid reveal">
+            <% t.focus.areas.forEach((area, index) => { %>
+                <div class="card" style="animation-delay: <%= index * 0.1 %>s">
+                    <i class="<%= area.icon %>"></i>
+                    <h3><%= area.title %></h3>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+</section>

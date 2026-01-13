@@ -1,0 +1,71 @@
+<section id="social" class="section">
+    <div class="container">
+        <h2 class="section-title reveal"><%= t.social.title %></h2>
+        
+        <!-- Social Media Links -->
+        <div class="social-links reveal">
+            <a href="https://facebook.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link facebook">
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+            </a>
+            <a href="https://instagram.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+
+        <!-- Latest Posts -->
+        <div class="social-posts reveal">
+            <h3 class="posts-title"><%= t.social.latestPosts %></h3>
+            
+            <div class="posts-grid">
+                <!-- Facebook Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </h4>
+                    <div class="facebook-feed">
+                        <!-- Facebook Page Plugin -->
+                        <div class="fb-page" 
+                             data-href="https://www.facebook.com/gajananapatil" 
+                             data-tabs="timeline" 
+                             data-width="500" 
+                             data-height="600" 
+                             data-small-header="false" 
+                             data-adapt-container-width="true" 
+                             data-hide-cover="false" 
+                             data-show-facepile="false">
+                            <blockquote cite="https://www.facebook.com/gajananapatil" class="fb-xfbml-parse-ignore">
+                                <a href="https://www.facebook.com/gajananapatil">Facebook Page</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instagram Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </h4>
+                    <div class="instagram-feed">
+                        <!-- Instagram Embed -->
+                        <div class="instagram-embed-container">
+                            <!-- Placeholder for Instagram posts -->
+                            <div class="instagram-placeholder">
+                                <i class="fab fa-instagram"></i>
+                                <p><%= t.social.visitInstagram %></p>
+                                <a href="https://instagram.com/gajananapatil" target="_blank" class="btn btn-primary">
+                                    <i class="fab fa-instagram"></i> <%= t.social.followInstagram %>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Facebook SDK -->
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0"></script>

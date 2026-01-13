@@ -1,0 +1,72 @@
+{
+  "title": "Gajanana Motiram Patil | Public Leader",
+  "name": "Gajanana Motiram Patil",
+  "party": "Shiv Sena (Eknath Shinde)",
+  "nav": {
+    "about": "About",
+    "journey": "Journey",
+    "vision": "Vision",
+    "focus": "Focus",
+    "social": "Social Media",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Strong Leadership. Honest Governance.",
+    "subtitle": "Working tirelessly for the development and welfare of the people.",
+    "cta1": "Contact Me",
+    "cta2": "Join the Movement"
+  },
+  "about": {
+    "title": "About the Leader",
+    "description": "Gajanana Motiram Patil is a committed public representative and social worker dedicated to people-centric development, transparency, and grassroots empowerment."
+  },
+  "journey": {
+    "title": "Political Journey",
+    "points": [
+      "Grassroots political worker",
+      "Organizer of public welfare programs",
+      "Strong advocate of development politics",
+      "Active citizen grievance redressal"
+    ]
+  },
+  "vision": {
+    "title": "Vision & Mission",
+    "description": "To build a prosperous, safe, and empowered society where governance reaches every citizen."
+  },
+  "focus": {
+    "title": "Key Focus Areas",
+    "areas": [
+      { "title": "Infrastructure Development", "icon": "fas fa-building" },
+      { "title": "Healthcare & Sanitation", "icon": "fas fa-heartbeat" },
+      { "title": "Education & Skill Development", "icon": "fas fa-graduation-cap" },
+      { "title": "Women & Youth Empowerment", "icon": "fas fa-users" },
+      { "title": "Farmer Welfare", "icon": "fas fa-tractor" },
+      { "title": "Public Safety", "icon": "fas fa-shield-alt" }
+    ]
+  },
+  "social": {
+    "title": "Connect With Us",
+    "latestPosts": "Latest Posts",
+    "visitInstagram": "Visit our Instagram for latest updates",
+    "followInstagram": "Follow on Instagram"
+  },
+  "contact": {
+    "title": "Contact",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Email",
+    "messagePlaceholder": "Your Message",
+    "submit": "Send Message"
+  },
+  "join": {
+    "title": "Join the Movement",
+    "subtitle": "Be a part of the change. Join our movement today.",
+    "fullnamePlaceholder": "Full Name",
+    "locationPlaceholder": "Location",
+    "emailPlaceholder": "Email",
+    "mobilePlaceholder": "Mobile Number",
+    "submit": "Join Now"
+  },
+  "footer": {
+    "copyright": "© 2025 Gajanana Motiram Patil | Shiv Sena (Eknath Shinde)"
+  }
+}

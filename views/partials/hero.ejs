@@ -1,0 +1,17 @@
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h2 class="hero-title animate-fade-in"><%= t.hero.title %></h2>
+            <p class="hero-subtitle animate-fade-in-delay"><%= t.hero.subtitle %></p>
+            <div class="buttons animate-fade-in-delay-2">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-envelope"></i> <%= t.hero.cta1 %>
+                </button>
+                <button class="btn btn-outline" onclick="openJoinModal()">
+                    <i class="fas fa-users"></i> <%= t.hero.cta2 %>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>

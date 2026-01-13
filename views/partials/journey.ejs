@@ -1,0 +1,13 @@
+<section id="journey" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal"><%= t.journey.title %></h2>
+        <ul class="journey-list reveal">
+            <% t.journey.points.forEach((point, index) => { %>
+                <li class="journey-item" style="animation-delay: <%= index * 0.1 %>s">
+                    <i class="fas fa-check-circle"></i>
+                    <span><%= point %></span>
+                </li>
+            <% }) %>
+        </ul>
+    </div>
+</section>

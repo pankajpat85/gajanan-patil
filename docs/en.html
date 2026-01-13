@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gajanana Motiram Patil | Public Leader</title>
+    <link rel="stylesheet" href="css/style.css?v=2" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <h1>Gajanana Motiram Patil</h1>
+                <p class="party">Shiv Sena (Eknath Shinde)</p>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="#about">About</a>
+                <a href="#journey">Journey</a>
+                <a href="#vision">Vision</a>
+                <a href="#focus">Focus</a>
+                <a href="#social">Social Media</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="language-switcher">
+                <button class="lang-btn " onclick="switchLanguage('mr')">मराठी</button>
+                <button class="lang-btn active" onclick="switchLanguage('en')">English</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h2 class="hero-title animate-fade-in">Strong Leadership. Honest Governance.</h2>
+            <p class="hero-subtitle animate-fade-in-delay">Working tirelessly for the development and welfare of the people.</p>
+            <div class="buttons animate-fade-in-delay-2">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </button>
+                <button class="btn btn-outline" onclick="openJoinModal()">
+                    <i class="fas fa-users"></i> Join the Movement
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">About the Leader</h2>
+        <div class="about-content reveal">
+            <p class="about-text">Gajanana Motiram Patil is a committed public representative and social worker dedicated to people-centric development, transparency, and grassroots empowerment.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="journey" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal">Political Journey</h2>
+        <ul class="journey-list reveal">
+            
+                <li class="journey-item" style="animation-delay: 0s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Grassroots political worker</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.1s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Organizer of public welfare programs</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.2s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Strong advocate of development politics</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.30000000000000004s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Active citizen grievance redressal</span>
+                </li>
+            
+        </ul>
+    </div>
+</section>
+
+    <section id="vision" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">Vision &amp; Mission</h2>
+        <div class="vision-content reveal">
+            <p class="vision-text">To build a prosperous, safe, and empowered society where governance reaches every citizen.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="focus" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal">Key Focus Areas</h2>
+        <div class="grid reveal">
+            
+                <div class="card" style="animation-delay: 0s">
+                    <i class="fas fa-building"></i>
+                    <h3>Infrastructure Development</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.1s">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Healthcare &amp; Sanitation</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.2s">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Education &amp; Skill Development</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.30000000000000004s">
+                    <i class="fas fa-users"></i>
+                    <h3>Women &amp; Youth Empowerment</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.4s">
+                    <i class="fas fa-tractor"></i>
+                    <h3>Farmer Welfare</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.5s">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Public Safety</h3>
+                </div>
+            
+        </div>
+    </div>
+</section>
+
+    <section id="social" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">Connect With Us</h2>
+        
+        <!-- Social Media Links -->
+        <div class="social-links reveal">
+            <a href="https://facebook.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link facebook">
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+            </a>
+            <a href="https://instagram.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+
+        <!-- Latest Posts -->
+        <div class="social-posts reveal">
+            <h3 class="posts-title">Latest Posts</h3>
+            
+            <div class="posts-grid">
+                <!-- Facebook Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </h4>
+                    <div class="facebook-feed">
+                        <!-- Facebook Page Plugin -->
+                        <div class="fb-page" 
+                             data-href="https://www.facebook.com/gajananapatil" 
+                             data-tabs="timeline" 
+                             data-width="500" 
+                             data-height="600" 
+                             data-small-header="false" 
+                             data-adapt-container-width="true" 
+                             data-hide-cover="false" 
+                             data-show-facepile="false">
+                            <blockquote cite="https://www.facebook.com/gajananapatil" class="fb-xfbml-parse-ignore">
+                                <a href="https://www.facebook.com/gajananapatil">Facebook Page</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instagram Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </h4>
+                    <div class="instagram-feed">
+                        <!-- Instagram Embed -->
+                        <div class="instagram-embed-container">
+                            <!-- Placeholder for Instagram posts -->
+                            <div class="instagram-placeholder">
+                                <i class="fab fa-instagram"></i>
+                                <p>Visit our Instagram for latest updates</p>
+                                <a href="https://instagram.com/gajananapatil" target="_blank" class="btn btn-primary">
+                                    <i class="fab fa-instagram"></i> Follow on Instagram
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Facebook SDK -->
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0"></script>
+
+    <section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">Contact</h2>
+        <form id="contactForm" class="contact-form reveal">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Email" required />
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+    </div>
+</section>
+
+    <footer class="footer">
+    <div class="container">
+        <p>© 2025 Gajanana Motiram Patil | Shiv Sena (Eknath Shinde)</p>
+    </div>
+</footer>
+
+    <!-- Join Movement Modal -->
+<div id="joinModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h2 class="modal-title">Join the Movement</h2>
+        <p class="modal-subtitle">Be a part of the change. Join our movement today.</p>
+        
+        <form id="joinForm" class="join-form">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="fullname" placeholder="Full Name" required />
+            </div>
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" name="location" placeholder="Location" required />
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Email" required />
+            </div>
+            <div class="form-group">
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile" placeholder="Mobile Number" pattern="[0-9]{10}" required />
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> Join Now
+            </button>
+        </form>
+        <div id="joinMessage" class="form-message"></div>
+    </div>
+</div>
+
+    
+    <script src="js/script.js?v=2"></script>
+</body>
+</html>

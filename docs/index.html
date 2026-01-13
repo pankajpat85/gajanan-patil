@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>गजानन मोतीराम पाटील | लोकनेता</title>
+    <link rel="stylesheet" href="css/style.css?v=2" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <h1>गजानन मोतीराम पाटील</h1>
+                <p class="party">शिवसेना (एकनाथ शिंदे)</p>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="#about">माहिती</a>
+                <a href="#journey">राजकीय प्रवास</a>
+                <a href="#vision">दृष्टीकोन</a>
+                <a href="#focus">फोकस क्षेत्रे</a>
+                <a href="#social">सोशल मीडिया</a>
+                <a href="#contact">संपर्क</a>
+            </nav>
+            <div class="language-switcher">
+                <button class="lang-btn active" onclick="switchLanguage('mr')">मराठी</button>
+                <button class="lang-btn " onclick="switchLanguage('en')">English</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+        <div class="hero-content">
+            <h2 class="hero-title animate-fade-in">मजबूत नेतृत्व. प्रामाणिक शासन.</h2>
+            <p class="hero-subtitle animate-fade-in-delay">लोकांच्या विकासासाठी आणि कल्याणासाठी अथक प्रयत्न.</p>
+            <div class="buttons animate-fade-in-delay-2">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-envelope"></i> माझ्याशी संपर्क साधा
+                </button>
+                <button class="btn btn-outline" onclick="openJoinModal()">
+                    <i class="fas fa-users"></i> चळवळीत सामील व्हा
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">नेत्याबद्दल</h2>
+        <div class="about-content reveal">
+            <p class="about-text">गजानन मोतीराम पाटील हे एक समर्पित लोकप्रतिनिधी आणि समाजसेवक आहेत जे लोककेंद्रित विकास, पारदर्शकता आणि तळागाळातील सक्षमीकरणासाठी वचनबद्ध आहेत.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="journey" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal">राजकीय प्रवास</h2>
+        <ul class="journey-list reveal">
+            
+                <li class="journey-item" style="animation-delay: 0s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>तळागाळातील राजकीय कार्यकर्ता</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.1s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>सार्वजनिक कल्याणकारी कार्यक्रमांचे आयोजक</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.2s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>विकास राजकीयतेचे मजबूत समर्थक</span>
+                </li>
+            
+                <li class="journey-item" style="animation-delay: 0.30000000000000004s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>सक्रिय नागरिक तक्रार निवारण</span>
+                </li>
+            
+        </ul>
+    </div>
+</section>
+
+    <section id="vision" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">दृष्टीकोन आणि ध्येय</h2>
+        <div class="vision-content reveal">
+            <p class="vision-text">एक समृद्ध, सुरक्षित आणि सशक्त समाज घडवणे जिथे शासन प्रत्येक नागरिकांपर्यंत पोहोचेल.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="focus" class="section section-light">
+    <div class="container">
+        <h2 class="section-title reveal">मुख्य फोकस क्षेत्रे</h2>
+        <div class="grid reveal">
+            
+                <div class="card" style="animation-delay: 0s">
+                    <i class="fas fa-building"></i>
+                    <h3>पायाभूत सुविधा विकास</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.1s">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>आरोग्य आणि स्वच्छता</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.2s">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>शिक्षण आणि कौशल्य विकास</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.30000000000000004s">
+                    <i class="fas fa-users"></i>
+                    <h3>महिला आणि युवा सक्षमीकरण</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.4s">
+                    <i class="fas fa-tractor"></i>
+                    <h3>शेतकरी कल्याण</h3>
+                </div>
+            
+                <div class="card" style="animation-delay: 0.5s">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>सार्वजनिक सुरक्षा</h3>
+                </div>
+            
+        </div>
+    </div>
+</section>
+
+    <section id="social" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">आमच्याशी जुडा</h2>
+        
+        <!-- Social Media Links -->
+        <div class="social-links reveal">
+            <a href="https://facebook.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link facebook">
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+            </a>
+            <a href="https://instagram.com/gajananapatil" target="_blank" rel="noopener noreferrer" class="social-link instagram">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+
+        <!-- Latest Posts -->
+        <div class="social-posts reveal">
+            <h3 class="posts-title">ताज्या पोस्ट</h3>
+            
+            <div class="posts-grid">
+                <!-- Facebook Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </h4>
+                    <div class="facebook-feed">
+                        <!-- Facebook Page Plugin -->
+                        <div class="fb-page" 
+                             data-href="https://www.facebook.com/gajananapatil" 
+                             data-tabs="timeline" 
+                             data-width="500" 
+                             data-height="600" 
+                             data-small-header="false" 
+                             data-adapt-container-width="true" 
+                             data-hide-cover="false" 
+                             data-show-facepile="false">
+                            <blockquote cite="https://www.facebook.com/gajananapatil" class="fb-xfbml-parse-ignore">
+                                <a href="https://www.facebook.com/gajananapatil">Facebook Page</a>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instagram Posts -->
+                <div class="post-column">
+                    <h4 class="platform-title">
+                        <i class="fab fa-instagram"></i> Instagram
+                    </h4>
+                    <div class="instagram-feed">
+                        <!-- Instagram Embed -->
+                        <div class="instagram-embed-container">
+                            <!-- Placeholder for Instagram posts -->
+                            <div class="instagram-placeholder">
+                                <i class="fab fa-instagram"></i>
+                                <p>Instagram वर आमच्या ताज्या अपडेट्ससाठी भेट द्या</p>
+                                <a href="https://instagram.com/gajananapatil" target="_blank" class="btn btn-primary">
+                                    <i class="fab fa-instagram"></i> Instagram वर फॉलो करा
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Facebook SDK -->
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0"></script>
+
+    <section id="contact" class="section">
+    <div class="container">
+        <h2 class="section-title reveal">संपर्क</h2>
+        <form id="contactForm" class="contact-form reveal">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="तुमचे नाव" required />
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="ईमेल" required />
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="5" placeholder="तुमचा संदेश" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> संदेश पाठवा
+            </button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+    </div>
+</section>
+
+    <footer class="footer">
+    <div class="container">
+        <p>© 2025 गजानन मोतीराम पाटील | शिवसेना (एकनाथ शिंदे)</p>
+    </div>
+</footer>
+
+    <!-- Join Movement Modal -->
+<div id="joinModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h2 class="modal-title">चळवळीत सामील व्हा</h2>
+        <p class="modal-subtitle">बदलाचा भाग व्हा. आमच्या चळवळीत सामील व्हा.</p>
+        
+        <form id="joinForm" class="join-form">
+            <div class="form-group">
+                <label>पूर्ण नाव</label>
+                <input type="text" name="fullname" placeholder="पूर्ण नाव" required />
+            </div>
+            <div class="form-group">
+                <label>स्थान</label>
+                <input type="text" name="location" placeholder="स्थान" required />
+            </div>
+            <div class="form-group">
+                <label>ईमेल</label>
+                <input type="email" name="email" placeholder="ईमेल" required />
+            </div>
+            <div class="form-group">
+                <label>मोबाईल नंबर</label>
+                <input type="tel" name="mobile" placeholder="मोबाईल नंबर" pattern="[0-9]{10}" required />
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> सामील व्हा
+            </button>
+        </form>
+        <div id="joinMessage" class="form-message"></div>
+    </div>
+</div>
+
+    
+    <script src="js/script.js?v=2"></script>
+</body>
+</html>

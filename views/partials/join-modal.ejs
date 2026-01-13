@@ -1,0 +1,31 @@
+<!-- Join Movement Modal -->
+<div id="joinModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <h2 class="modal-title"><%= t.join.title %></h2>
+        <p class="modal-subtitle"><%= t.join.subtitle %></p>
+        
+        <form id="joinForm" class="join-form">
+            <div class="form-group">
+                <label><%= t.join.fullnamePlaceholder %></label>
+                <input type="text" name="fullname" placeholder="<%= t.join.fullnamePlaceholder %>" required />
+            </div>
+            <div class="form-group">
+                <label><%= t.join.locationPlaceholder %></label>
+                <input type="text" name="location" placeholder="<%= t.join.locationPlaceholder %>" required />
+            </div>
+            <div class="form-group">
+                <label><%= t.join.emailPlaceholder %></label>
+                <input type="email" name="email" placeholder="<%= t.join.emailPlaceholder %>" required />
+            </div>
+            <div class="form-group">
+                <label><%= t.join.mobilePlaceholder %></label>
+                <input type="tel" name="mobile" placeholder="<%= t.join.mobilePlaceholder %>" pattern="[0-9]{10}" required />
+            </div>
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i> <%= t.join.submit %>
+            </button>
+        </form>
+        <div id="joinMessage" class="form-message"></div>
+    </div>
+</div>

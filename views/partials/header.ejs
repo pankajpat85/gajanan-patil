@@ -1,0 +1,27 @@
+<header class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <h1><%= t.name %></h1>
+                <p class="party"><%= t.party %></p>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav" id="nav">
+                <a href="#about"><%= t.nav.about %></a>
+                <a href="#journey"><%= t.nav.journey %></a>
+                <a href="#vision"><%= t.nav.vision %></a>
+                <a href="#focus"><%= t.nav.focus %></a>
+                <a href="#social"><%= t.nav.social %></a>
+                <a href="#contact"><%= t.nav.contact %></a>
+            </nav>
+            <div class="language-switcher">
+                <button class="lang-btn <%= currentLang === 'mr' ? 'active' : '' %>" onclick="switchLanguage('mr')">मराठी</button>
+                <button class="lang-btn <%= currentLang === 'en' ? 'active' : '' %>" onclick="switchLanguage('en')">English</button>
+            </div>
+        </div>
+    </div>
+</header>
